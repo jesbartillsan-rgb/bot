@@ -1,0 +1,83 @@
+{
+  "token": "MTUyMTEyNjQ2NzM2MTMxMjkxOA.GM1_vi.yCrGMIYx6bZsM7pe6Mbt3CdjNwISLNrFchuQZk",
+  "guild_id": 578180320822689804,
+  "income_hour": 20,
+
+  "channels": {
+    "income": 123456789012345678,
+    "warnings": 123456789012345678
+  },
+
+  "roles": {
+    "🌲 Dřevorubecký kemp": {
+      "income": {
+        "🪵 Dřevo": 30
+      }
+    },
+    "⛏️ Železný důl": {
+      "income": {
+        "⛏️ Železo": 25,
+        "🪨 Kámen": 15
+      }
+    },
+    "🌾 Zemědělská vesnice": {
+      "income": {
+        "🍞 Jídlo": 50,
+        "🪙 Zlaťáky": 5
+      }
+    },
+    "💎 Diamantový důl": {
+      "income": {
+        "💎 Drahé kameny": 10,
+        "🪨 Kámen": 20
+      }
+    },
+    "🏰 Feudální pán": {
+      "income": {
+        "🪙 Zlaťáky": 40,
+        "👥 Obyvatelé": 5
+      },
+      "outcome": {
+        "🍞 Jídlo": 20
+      }
+    },
+    "⚔️ Nájezdy": {
+      "modifier": 0.70
+    },
+    "🌟 Požehnání bohů": {
+      "modifier": 1.20
+    }
+  },
+
+  "consumption": {
+    "⚔️ Vojáci": {
+      "🪙 Zlaťáky": 1
+    },
+    "🐴 Koně": {
+      "🍞 Jídlo": 1
+    },
+    "👥 Obyvatelé": {
+      "🍞 Jídlo": 1
+    }
+  },
+
+  "shop": {
+    "Lektvar léčení": {
+      "🌿 Byliny": 30,
+      "🪙 Zlaťáky": 10
+    },
+    "Železný meč": {
+      "⛏️ Železo": 50,
+      "🪙 Zlaťáky": 20
+    },
+    "Runový štít": {
+      "💎 Drahé kameny": 40,
+      "⛏️ Železo": 30
+    },
+    "Katapult": {
+      "🪵 Dřevo": 80,
+      "⛏️ Železo": 40,
+      "🪙 Zlaťáky": 50
+    }
+  }
+}
